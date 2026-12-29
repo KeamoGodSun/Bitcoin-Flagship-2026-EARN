@@ -15,7 +15,7 @@ Learn skills. Earn sats. Spend them locally. Keep value circulating.
 - **Lodges, Resorts and Reserves**: Hospitality venues connected through vouchers and event tickets for stays, tours, food, and experiences, linking local food, energy, and service suppliers into the supply loop.
 - **Work and Skills Pipeline**: Earning opportunities and receipt-auditing roles aligned with **AuB Labs** training in coding, robotics, drones, electricity, and mining so learners can move from skills to income.
 
-## Current Build (v2.1)
+## Current Build
 
 - **B.A.S.E. System 100**: Merchant, voucher, and loyalty system in active development inside a private repository.
 - **Merchant Onboarding**: Preparing participating West Rand shops and stalls for Lightning till acceptance and receipt assaying.
@@ -32,7 +32,7 @@ Learn skills. Earn sats. Spend them locally. Keep value circulating.
 ## Live Hub and Other Pillars
 
 - **Flagship Hub**: [bitcoinflagship.com](https://bitcoinflagship.com)
-- **LEARN**: AuB Labs Centre — coding, robotics, drones, electricity, mining, and financial literacy.
+- **LEARN**: AuB Labs Centre — coding, robotics, drones, electricity, mining, game theory and financial literacy.
 - **ENJOY**: Tours, expos, media, hospitality, and Market Day experiences.
 
 West Rand, South Africa. Learn, Earn, Enjoy.
