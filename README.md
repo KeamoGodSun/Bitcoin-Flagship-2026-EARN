@@ -1,38 +1,48 @@
-# Bitcoin Flagship 2026: EARN
+# Bitcoin Flagship — 2026 EARN
 
-**EARN** is the income pillar of **Bitcoin Flagship**, a sound-money-aligned circular economy being built across Mohlakeng, Randfontein, and the wider West Rand.
+**Spend it. Grow it. Keep it local.**
 
-Learn skills. Earn sats. Spend them locally. Keep value circulating.
+`STREET = spend (B.A.S.E Systems Street) | HOUSE = pitch (House Randfontein) | CENTRE = learn (AuB Labs Development Centre)`
 
-## How Value Circulates
+`Bitcoin-Flagship-2026-EARN` powers the commercial, energy, and revenue infrastructure of the **Bitcoin Flagship** ecosystem—connecting local merchants, solar mining, essential reserves, and multi-channel advertising in **Randfontein, West Rand** and across South Africa.
 
-- **B.A.S.E. System 100 (Merchants and Market Stalls)**: Neighborhood shops, spazas, food vendors, and local service providers accept Lightning payments via their own Blink or Lightning QR at the till, or ZAR settlement, with **no account needed, optional loyalty stamp ID**.
-  - **Tier 0 Vouchers**: R10, R20, R50, R100, and R200 denominations, capped at R500 per batch and R500/day per participating shop, with R22 to R100 qualifying spend.
-  - **Au10 and Au100 Merchant-Funded Loyalty**: Every 10th qualifying visit unlocks 10% off (capped at R10). Every 100th visit unlocks a free basket up to the 99-visit integer average (capped at R100).
-  - **Accessibility**: Smartphone QR-first, with **USSD Feature-Phone Access (In Pilot)**.
-- **Transport Partners**: Local transport operators linked into the same payment and voucher network so daily movement keeps value circulating locally.
-- **Sunsats Solar Mining**: Solar-powered mining pilots at farms, lodges, resorts, and reserves, turning off-grid and curtailed solar capacity into Bitcoin mining revenue and hands-on power education.
-- **Lodges, Resorts and Reserves**: Hospitality venues connected through vouchers and event tickets for stays, tours, food, and experiences, linking local food, energy, and service suppliers into the supply loop.
-- **Work and Skills Pipeline**: Earning opportunities and receipt-auditing roles aligned with **AuB Labs** training in coding, robotics, drones, electricity, and mining so learners can move from skills to income.
+---
 
-## Current Build (v2.1)
+## Core EARN Verticals
 
-- **B.A.S.E. System 100**: Merchant, voucher, and loyalty system in active development inside a private repository.
-- **Merchant Onboarding**: Preparing participating West Rand shops and stalls for Lightning till acceptance and receipt assaying.
-- **Sunsats Pilots**: Evaluating farm and hospitality sites for solar-powered mining setups.
-- **Market Day**: Planning a recurring local market where sats are earned, spent, and redeemed in one place.
+1. **B.A.S.E Systems Street** — Street-level merchant corridor and everyday Bitcoin spending hub.
+2. **Market Merchants** — Onboarding and tooling for local shops, service providers, and market vendors.
+3. **Sunsats (Solar Mining Farms)** — Solar-backed Bitcoin mining infrastructure linking clean energy production to local economic value.
+4. **Lodges & Resorts** — Hospitality and accommodation partners accepting Bitcoin payments and hosting community stays.
+5. **Reserves (Food • Energy • Hygiene)** — Practical community supply reserves reinforcing local resilience.
+6. **Vouchers** — Redeemable local vouchers bridging cash-to-Bitcoin onboarding and merchant settlement.
+7. **Tickets** — Event, expo, tour, and workshop ticketing integrated with local merchant rails.
 
-## Partnership Ask
+---
 
-- Onboard your shop, stall, or transport business as a Bitcoin-accepting merchant.
-- List your lodge, resort, or reserve for voucher and ticket redemption.
-- Host a Sunsats solar-mining pilot on your farm or venue.
-- Sponsor merchant kits, Market Day vouchers, or learner earning opportunities.
+## Multi-Field Exposure & Ad Revenue Channels
 
-## Live Hub and Other Pillars
+In addition to direct merchant commerce and energy operations, the ecosystem leverages **Digital Billboards & Signage** (part of the **ENJOY** pillar) to support cross-field visibility and secondary revenue:
 
-- **Flagship Hub**: [bitcoinflagship.com](https://bitcoinflagship.com)
-- **LEARN**: AuB Labs Centre — coding, robotics, drones, electricity, mining, game theory and financial literacy.
-- **ENJOY**: Tours, expos, media, hospitality, and Market Day experiences.
+* **Cross-Vertical Promotion:** Allocates rotating screen and signage slots across **LEARN** tracks (AuB Labs, Coding, Robotics, Droning, Mining + Electricity, Au Economics, Financial Literacy), **EARN** merchants, and **ENJOY** events.
+* **Commercial & Partner Ad Slots:** Opens digital billboard and physical signage inventory to local businesses and aligned sponsors, creating a sustainable additional revenue stream for the build.
+* **QR-to-Action Conversion:** Connects physical and digital displays directly to merchant offers, event tickets, and voucher redemptions.
 
-West Rand, South Africa. Learn, Earn, Enjoy.
+---
+
+## Ecosystem Repositories
+
+* **[Bitcoin-Flagship](https://github.com)** — Core architecture, brand system, and multi-pillar overview (`bitcoinflagship.com`).
+* **[Bitcoin-Flagship-2026-EARN](https://github.com)** — Circular economy commerce, merchant infrastructure, vouchers, tickets, and revenue/reward flows.
+* **[bitcoin-flagship-south-africa-2026](https://github.com)** — Regional South African rollout anchored in Randfontein, West Rand.
+
+---
+
+## Operational Base & Contact
+
+**Spend it. Grow it. Keep it local.**
+
+* **Location:** Randfontein, West Rand, South Africa (`@ AuB Labs • House Randfontein • B.A.S.E Systems Street`)
+* **Website:** `bitcoinflagship.com`
+* **Verification:** Full resume and merchant references available on request.
+
